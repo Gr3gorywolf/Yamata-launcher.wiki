@@ -7,7 +7,7 @@
 ## Games and Emulators
 
 - [Games Library Management](Games-Library-Management)
-- [Emulators](Emulators)
+- [Emulators & Launching](Emulators-&-Games-launching)
 
 ---
 ## External sources
