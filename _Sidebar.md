@@ -1,15 +1,6 @@
 ## Getting Started
 - [Introduction](Home)
-
----
-## Installation
-
-- [Windows Installation](Installation-Windows)
-- [macOS Installation](Installation-macOS)
-- [Linux Installation](Installation-Linux)
-- [Android Installation](Installation-Android)
-- [SteamOS Installation](Installation-SteamOS)
-- [Batocera Installation](Installation-Batocera)
+- [Installation](Installation)
 - [Updating the Application](Updating)
 
 ---
