@@ -24,14 +24,15 @@
 - [Game Launching](Game-Launching)
 
 ---
-## Catalogs and Sources
+## External sources
 
+- [Introduction](External-sources)
 - [Catalog System Overview](Catalog-System)
-- [Adding Catalogs](Adding-Catalogs)
-- [Managing Sources](Managing-Sources)
 - [Web Sources Manager](Web-Sources-Manager)
-- [Creating Custom Sources](Creating-Sources)
-- [Source Format Specification](Source-Specification)
+- [Managing Sources](Managing-Sources)
+- [Game Catalog sources](Game-Catalog-sources)
+- [Download sources](Download-sources)
+
 
 ---
 ## Downloads
@@ -44,9 +45,9 @@
 - [Extraction System (7z)](Extraction)
 
 ---
-## ROM and Emulator Support
+## Games and Emulator Support
 
-- [ROM Library Management](ROM-Library)
+- [Games Library Management](ROM-Library)
 - [Metadata and Scraping](Metadata)
 - [Android Emulator Intents](Android-Intents)
 - [Console Mapping and Organization](Console-Mapping)
