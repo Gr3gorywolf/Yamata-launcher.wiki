@@ -7,9 +7,7 @@
 ## Games and Emulators
 
 - [Games Library Management](ROM-Library)
-- [Metadata and Scraping](Metadata)
 - [Android Emulator Intents](Android-Intents)
-- [Console Mapping and Organization](Console-Mapping)
 
 ---
 ## External sources
