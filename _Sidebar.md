@@ -4,42 +4,30 @@
 - [Updating the Application](Updating)
 
 ---
-## Game Library
-
-- [Adding Games](Adding-Games)
-- [Manual Entries](Manual-Games)
-- [Executable Detection](Executable-Detection)
-- [Playtime Tracking](Playtime-Tracking)
-- [Game Launching](Game-Launching)
-
----
-## External sources
-
-- [Introduction](External-sources)
-- [Catalog System Overview](Catalog-System)
-- [Web Sources Manager](Web-Sources-Manager)
-- [Managing Sources](Managing-Sources)
-- [Game Catalog sources](Game-Catalog-sources)
-- [Download sources](Download-sources)
-
-
----
-## Downloads
-
-- [Download System Overview](Downloads-Overview)
-- [HTTP Downloads](HTTP-Downloads)
-- [Torrent Downloads](Torrent-Downloads)
-- [Supported File Hosters](Supported-Hosters)
-- [Resume and Recovery](Download-Resume)
-- [Extraction System (7z)](Extraction)
-
----
 ## Games and Emulator Support
 
 - [Games Library Management](ROM-Library)
 - [Metadata and Scraping](Metadata)
 - [Android Emulator Intents](Android-Intents)
 - [Console Mapping and Organization](Console-Mapping)
+
+---
+## External sources
+
+- [Introduction](External-sources)
+- [Catalog System Overview](Catalog-System)
+- [Managing Sources](Managing-Sources)
+- [Web Sources Manager](Web-Sources-Manager)
+- [How to Create a game catalog source](Game-Catalog-sources)
+- [How to create a download source](Download-sources)
+
+
+---
+## Downloads
+
+- [Download System Overview](Downloads-Overview)
+- [Extraction System (7z)](Extraction)
+
 
 ---
 
