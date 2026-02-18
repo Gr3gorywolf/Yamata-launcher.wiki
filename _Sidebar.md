@@ -4,7 +4,7 @@
 - [Updating the Application](Updating)
 
 ---
-## Games and Emulator Support
+## Games and Emulators
 
 - [Games Library Management](ROM-Library)
 - [Metadata and Scraping](Metadata)
