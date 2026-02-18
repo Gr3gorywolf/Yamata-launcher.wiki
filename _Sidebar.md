@@ -18,7 +18,7 @@
 - [Catalog System Overview](Catalog-System)
 - [Managing Sources](Managing-Sources)
 - [Web Sources Manager](Web-Sources-Manager)
-- [How to Create a game catalog source](Game-Catalog-sources)
+- [How to make a game catalog source](How-to-make-a-game-catalog-source)
 - [How to create a download source](Download-sources)
 
 
