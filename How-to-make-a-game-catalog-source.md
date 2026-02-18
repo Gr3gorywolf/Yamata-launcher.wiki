@@ -8,7 +8,7 @@ In order to make a game catalog source you should host a json file on a accesibl
 ```json
 {
   "console": {
-    "name": Test console",
+    "name": "Test console",
     "slug": "test",
     "logoUrl": "https://logo.com/logo",
     "description": "Short description"
