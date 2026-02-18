@@ -1,5 +1,3 @@
-# Installation
-
 This page explains how to install Yamata Launcher on all supported platforms.
 
 The latest builds are available on the official Releases page:
