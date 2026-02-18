@@ -24,8 +24,8 @@
 ## Downloads
 
 - [Download System Overview](Downloads-Overview)
-- [Extraction System (7z)](Extraction)
-
+- [Extraction System (7z)](Extraction-System)
+- [Game executable lookup](Game-executable-lookup)
 
 ---
 
