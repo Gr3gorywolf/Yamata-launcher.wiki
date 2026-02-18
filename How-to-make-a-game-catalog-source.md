@@ -1,6 +1,8 @@
 
 Game Catalog Sources define a collection of games that Yamata can display in the catalog. These sources provide metadata such as title, platform, images, and optional additional information. the game catalogs are stackables, so you can have more than 1 game catalog for the same system.
 
+the official game catalog sources were made by using [This scraper](https://github.com/Gr3gorywolf/libretro-roms-scraper) you can use it as a reference for creating your scraper or you can just fork it and put your custom logic
+
 In order to make a game catalog source you should host a json file on a accesible http host, it can be a public github repository that can expose the raw file url, the JSON structure of a game catalog source is the following
 
 ## Structure
