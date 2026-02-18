@@ -19,7 +19,7 @@
 - [Managing Sources](Managing-Sources)
 - [Web Sources Manager](Web-Sources-Manager)
 - [How to make a game catalog source](How-to-make-a-game-catalog-source)
-- [How to create a download source](Download-sources)
+- [How to make a download source](How-to-make-a-download-source)
 
 
 ---
