@@ -7,7 +7,7 @@
 ## Games and Emulators
 
 - [Games Library Management](Games-Library-Management)
-- [Android Emulator Intents](Android-Intents)
+- [Emulators](Emulators)
 
 ---
 ## External sources
