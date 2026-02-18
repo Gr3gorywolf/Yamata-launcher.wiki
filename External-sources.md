@@ -1,59 +1,15 @@
 # External Sources
 
-Yamata Launcher supports external sources that allow users to extend the application with custom content providers.
+Yamata Launcher supports external sources that allow users to extend the application with custom content providers, By default Yamata doesn't come with any external source, you have to build the sources by yourself following the detailed structure
 
 There are two types of external sources:
 
 - Game Catalog Sources – Provide lists of games and metadata.
 - Download Sources – Provide download links for games or ROMs.
 
-Both source types use JSON files and can be hosted locally or remotely.
+Both source types use JSON files and should be hosted on a place that the launcher can easily download such as a public github repo or a personal http server.
 
 ---
-
-# Game Catalog Sources
-
-Game Catalog Sources define a collection of games that Yamata can display in the catalog. These sources provide metadata such as title, platform, images, and optional additional information.
-
-## Structure
-
-```json
-{
-  "id": "my-catalog",
-  "name": "My Catalog",
-  "description": "Custom catalog example",
-  "version": 1,
-  "games": [
-    {
-      "id": "game-001",
-      "title": "Example Game",
-      "platform": "windows",
-      "vendor": "PC",
-      "description": "Game description",
-      "releaseYear": 2020,
-      "genres": ["Action", "Adventure"],
-      "images": {
-        "cover": "https://example.com/cover.jpg",
-        "background": "https://example.com/background.jpg"
-      },
-      "metadata": {
-        "playtime": 10,
-        "developer": "Studio Name",
-        "publisher": "Publisher Name"
-      }
-    }
-  ]
-} 
-```
-
-Field | Type | Required | Description
--- | -- | -- | --
-id | string | Yes | Unique identifier for the catalog
-name | string | Yes | Display name
-description | string | No | Optional description
-version | number | Yes | Schema or content version
-games | array | Yes | List of games
-
 
 # Download Sources
 
