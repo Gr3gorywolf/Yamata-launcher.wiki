@@ -1,5 +1,3 @@
-# Catalog System
-
 The Catalog System is the foundation of content discovery in Yamata Launcher.
 
 It allows the application to display platforms and their games in a structured way, while remaining fully extensible through external sources.
