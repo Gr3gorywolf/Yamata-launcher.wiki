@@ -1,6 +1,6 @@
 Yamata launcher allows you to have your own game library, its as simple as clicking on the plus button on the game card to add a game to your library 
 
-<img alt="image" src="https://github.com/user-attachments/assets/d02587f2-db11-4f3d-9309-bc4063779abd" />
+<img width="386" height="600" alt="image" src="https://github.com/user-attachments/assets/d02587f2-db11-4f3d-9309-bc4063779abd" />
 
 Having a game added on the library will allow you to set a rom or binary to be launched on a emulator by clicking on the three dots menu
 
@@ -9,7 +9,8 @@ Having a game added on the library will allow you to set a rom or binary to be l
 
 ### Game settings modal
 This modal will allow you to setup certain stuffs on the game
-<img  alt="image" src="https://github.com/user-attachments/assets/84566a05-6535-43d3-9d67-1d6b06cb01af" />
+
+<img width="386" height="720" alt="image" src="https://github.com/user-attachments/assets/84566a05-6535-43d3-9d67-1d6b06cb01af" />
 
 - Rom path: Path of the rom or binary to be launcher, once this field is set you will be able to directly play by clicking Play on the card
 - Emulator override: Its a field to select a custom emulator for that specific rom
