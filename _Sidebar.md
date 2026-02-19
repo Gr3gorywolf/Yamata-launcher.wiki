@@ -30,7 +30,7 @@
 ---
 
 ## Architecture and Development
-- [Building from Source](Building)
+- [Building from Source](Building-from-source)
 - [Contributing](Contributing)
 
 ---
