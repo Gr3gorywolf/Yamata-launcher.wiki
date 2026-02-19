@@ -54,7 +54,7 @@ In order to make a game catalog source you should host a json file on a accesibl
 | name | string | Yes | Display name of the console or platform |
 | slug | string | Yes | Unique identifier for the console. Used internally to group platforms, please refer to [This file](https://github.com/Gr3gorywolf/Yamata-launcher/blob/master/lib/constants/console_constants.dart) to have a reference of the used slugs, you can use an unique slug for your collection and it will work but keep in mind that in order to work the download source must match with this slug |
 | logoUrl | string (URL) | No | URL of the console logo image, if specified and the application will use that logo to be displayed on the explore screen in case that the logo its not built in on the app |
-| description | string | No | Short description of the platform |
+| description | string | No | Short description of the source and the platform |
 
 ---
 
