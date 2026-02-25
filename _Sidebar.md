@@ -1,6 +1,7 @@
 ## Getting Started
 - [Introduction](Home)
 - [Installation](Installation)
+- [Common issues](Common-issues)
 - [Updating the Application](Updating)
 
 ---
