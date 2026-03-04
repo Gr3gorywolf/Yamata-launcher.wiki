@@ -23,8 +23,8 @@
 
 ---
 ## Downloads
-
 - [Download System Overview](Downloads-Overview)
+- [Manual interaction hosters](Manual-interaction-on-download-sources)
 - [Extraction System (7z)](Extraction-System)
 - [Game executable lookup](Game-executable-lookup)
 
