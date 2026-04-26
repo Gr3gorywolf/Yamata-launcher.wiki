@@ -9,6 +9,7 @@
 
 - [Games Library Management](Games-Library-Management)
 - [Emulators & Launching](Emulators-&-Games-launching)
+- [Game runners](Game-runners)
 
 ---
 ## External sources
